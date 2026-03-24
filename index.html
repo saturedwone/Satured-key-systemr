@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saturated Hub Raw</title> 
+    
+    <style>
+        /* Requisito 1: Toda la web blanca */
+        body, html {
+            margin: 0;
+            padding: 20px;
+            background-color: white;
+            color: black; /* Texto negro para que se vea */
+            font-family: monospace; /* Fuente de código */
+            font-size: 14px;
+            
+            /* Requisito 3: Nadie lo puede seleccionar o copiar */
+            -webkit-user-select: none;  /* Safari/Chrome/iOS */
+            -moz-user-select: none;     /* Firefox */
+            -ms-user-select: none;      /* IE/Edge */
+            user-select: none;          /* Estándar */
+            
+            cursor: default; /* Puntero normal, no de selección */
+        }
+    </style>
+    
+    <script>
+        // Medidas de seguridad adicionales para móviles y escritorio
+        
+        // Desactivar el menú contextual (clic derecho / pulsación larga)
+        document.addEventListener('contextmenu', function(e) {
+            e.preventDefault();
+        });
+
+        // Desactivar combinaciones de teclas de copia (Ctrl+C, Ctrl+U, etc.)
+        document.addEventListener('keydown', function(e) {
+            if (e.ctrlKey && (e.key === 'c' || e.key === 'u' || e.key === 's' || e.key === 'i' || e.key === 'j')) {
+                e.preventDefault();
+                return false;
+            }
+        });
+        
+        // Desactivar el arrastre del texto
+        document.addEventListener('dragstart', function(e) {
+            e.preventDefault();
+        });
+    </script>
+</head>
+<body onselectstart="return false">
+    
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/saturedwone/Satured-hub-universal-madre-by-amin_sayan/refs/heads/main/Satured%20hub%20universal%20madre%20by%20amin_sayan"))()
+
+</body>
+</html>
